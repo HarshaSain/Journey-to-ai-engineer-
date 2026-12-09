@@ -1,0 +1,14 @@
+[project]
+name = "ai-2026"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.uv.workspace]
+members = [
+    "day1",
+    "day2",
+    "day3",
+    "day4",
+    "day5"
+]
