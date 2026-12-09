@@ -15,3 +15,5 @@ wheels/
 *.egg-info
 # IDE
 .vscode/
+
+day5/resumes/
