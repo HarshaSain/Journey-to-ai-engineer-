@@ -11,12 +11,9 @@ if not My_api_key:
     raise ValueError("Apikey error")
 
 client = Groq(api_key = My_api_key)
-models = client.models.list()
-
-for m in models.data:
-    print(m.id)
 
 model = "openai/gpt-oss-120b"
+
 role = "user"
 prompt = "Do you know Justin Bieber"
 message = {

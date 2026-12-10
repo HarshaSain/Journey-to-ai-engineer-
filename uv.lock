@@ -10,6 +10,7 @@ members = [
     "day3",
     "day4",
     "day5",
+    "day6",
 ]
 
 [[package]]
@@ -128,6 +129,11 @@ requires-dist = [
     { name = "python-docx", specifier = ">=1.2.0" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
 ]
+
+[[package]]
+name = "day6"
+version = "0.1.0"
+source = { editable = "day6" }
 
 [[package]]
 name = "distro"
