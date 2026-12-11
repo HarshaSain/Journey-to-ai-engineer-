@@ -11,6 +11,7 @@ members = [
     "day4",
     "day5",
     "day6",
+    "day7",
 ]
 
 [[package]]
@@ -134,6 +135,11 @@ requires-dist = [
 name = "day6"
 version = "0.1.0"
 source = { editable = "day6" }
+
+[[package]]
+name = "day7"
+version = "0.1.0"
+source = { editable = "day7" }
 
 [[package]]
 name = "distro"
