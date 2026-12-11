@@ -13,6 +13,7 @@ members = [
     "day6",
     "day7",
     "day8",
+    "day9",
 ]
 
 [[package]]
@@ -146,6 +147,11 @@ source = { editable = "day7" }
 name = "day8"
 version = "0.1.0"
 source = { editable = "day8" }
+
+[[package]]
+name = "day9"
+version = "0.1.0"
+source = { editable = "day9" }
 
 [[package]]
 name = "distro"
