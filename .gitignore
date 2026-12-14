@@ -1,6 +1,32 @@
+# # Virtual environments
+# venv/
+# **/venv/
+
+# # Environment variables
+# .env
+# **/.env
+
+# # Python cache
+# __pycache__/
+# *.pyc
+# build/
+# dist/
+# wheels/
+# *.egg-info
+# # IDE
+# .vscode/
+
+# day5/resumes/
+# # Personal resume
+# day10/backend/my_resume.pdf
+# day5/resumes/
+
+```gitignore
 # Virtual environments
 venv/
 **/venv/
+.venv/
+**/.venv/
 
 # Environment variables
 .env
@@ -9,14 +35,20 @@ venv/
 # Python cache
 __pycache__/
 *.pyc
+*.pyo
+
+# Build files
 build/
 dist/
 wheels/
-*.egg-info
+*.egg-info/
+
 # IDE
 .vscode/
 
-day5/resumes/
-# Personal resume
-day10/backend/my_resume.pdf
-day5/resumes/
+# Personal files
+AI/day5/resumes/
+AI/day10/backend/my_resume.pdf
+# Git backup
+Journey-to-ai-engineer-backup.bundle
+```
